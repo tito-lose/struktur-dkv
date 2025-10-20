@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Struktur Kelas X DKV — SMK KRISTEN 1</title>
+  <style>
+    :root {
+      --accent: #4f46e5;
+      --muted: #333;
+      --radius: 20px;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+      font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-image: url('https://files.catbox.moe/76t4ov.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: #000;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: rgba(255, 255, 255, 0.35);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(0,0,0,0.1);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      padding: 20px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-radius: 0 0 var(--radius) var(--radius);
+      color: #000;
+    }
+
+    .container { max-width: 1200px; margin: 0 auto; }
+
+    .top { display: flex; justify-content: space-between; align-items: center; }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .logo {
+      width: 60px; height: 60px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, var(--accent), #06b6d4);
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-weight: 700; font-size: 20px;
+      box-shadow: 0 6px 18px rgba(79,70,229,0.5);
+      transition: transform 0.3s ease;
+    }
+    .logo:hover { transform: rotate(5deg) scale(1.1); }
+
+    main { padding: 40px 24px; }
+
+    .card {
+      background: rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(20px);
+      border-radius: var(--radius);
+      padding: 32px;
+      box-shadow: var(--shadow);
+      margin-bottom: 40px;
+      border: 1px solid rgba(0,0,0,0.1);
+      color: #000;
+    }
+
+    .section-title {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: #000;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title::after {
+      content: '▶';
+      transition: transform 0.3s ease;
+    }
+    .section-title.expanded::after {
+      transform: rotate(90deg);
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-bottom: 32px;
+    }
+
+    .info-item {
+      background: rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(10px);
+      border-radius: 16px;
+      padding: 20px;
+      border: 1px solid rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      color: #000;
+    }
+    .info-item:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    }
+
+    .info-item div:first-child { font-size: 14px; color: #222; margin-bottom: 8px; font-weight: 500; }
+    .info-item div:nth-child(2) { font-weight: 700; font-size: 18px; color: #000; }
+    .info-item div:nth-child(3) { font-size: 13px; color: #333; }
+
+    .roster {
+      display: none;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 16px;
+      animation: fadeIn 0.5s ease;
+    }
+    .roster.show { display: grid; }
+
+    .student {
+      background: rgba(255,255,255,0.6);
+      backdrop-filter: blur(12px);
+      border-radius: 16px;
+      text-align: center;
+      padding: 20px 16px;
+      border: 1px solid rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      color: #000;
+    }
+    .student:hover {
+      transform: translateY(-8px) scale(1.05);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    }
+
+    .student img {
+      width: 80px; height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 12px;
+      border: 3px solid var(--accent);
+    }
+
+    .role { font-size: 13px; color: #333; font-weight: 500; }
+
+    .gallery {
+      display: none;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 24px;
+      animation: fadeIn 0.5s ease;
+    }
+    .gallery.show { display: grid; }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 16px;
+      object-fit: cover;
+      height: 180px;
+      transition: all 0.4s ease;
+      cursor: pointer;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.08) rotate(1deg);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px;
+      font-size: 15px;
+      color: #000;
+      background: rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(20px);
+      border-top: 1px solid rgba(0,0,0,0.1);
+      margin-top: 40px;
+      border-radius: var(--radius) var(--radius) 0 0;
+    }
+
+    @media (max-width: 768px) {
+      .info-grid { grid-template-columns: 1fr; }
+      .roster { grid-template-columns: repeat(2, 1fr); }
+      .gallery { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+      body { background-attachment: scroll; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container top">
+      <div class="brand">
+        <div>
+          <div style="font-weight:700;font-size:18px">Struktur Kelas — X DKV</div>
+          <div style="font-size:14px;">SMK KRISTEN 1</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="card">
+        <div class="section-title">Struktur Kelas X DKV</div>
+        <div class="info-grid">
+          <div class="info-item">
+            <div>Wali Kelas</div>
+            <div>Ibu Theresia Anggraini, S.Pd</div>
+            <div>NIP: 19780605 200501 2 005</div>
+          </div>
+          <div class="info-item">
+            <div>Ketua Kelas</div>
+            <div>Anton Putra</div>
+            <div>NIS: 10234</div>
+          </div>
+          <div class="info-item">
+            <div>Wakil Ketua</div>
+            <div>Maya Lestari</div>
+            <div>NIS: 10251</div>
+          </div>
+          <div class="info-item">
+            <div>Bendahara</div>
+            <div>Rico Saputra</div>
+            <div>NIS: 10270</div>
+          </div>
+        </div>
+
+        <div class="section-title" id="roster-toggle">👥 Daftar Anggota</div>
+        <div class="roster" id="roster-list">
+          <div class="student"><img src="https://files.catbox.moe/a1.jpg"><div style="font-weight:600">Siti</div><div class="role">NIS:10201</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a2.jpg"><div style="font-weight:600">Dedi</div><div class="role">NIS:10202</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a3.jpg"><div style="font-weight:600">Nina</div><div class="role">NIS:10203</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a4.jpg"><div style="font-weight:600">Rian</div><div class="role">NIS:10204</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a5.jpg"><div style="font-weight:600">Ahmad</div><div class="role">NIS:10205</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a6.jpg"><div style="font-weight:600">Bella</div><div class="role">NIS:10206</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a7.jpg"><div style="font-weight:600">Chandra</div><div class="role">NIS:10207</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a8.jpg"><div style="font-weight:600">Dewi</div><div class="role">NIS:10208</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a9.jpg"><div style="font-weight:600">Eko</div><div class="role">NIS:10209</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a10.jpg"><div style="font-weight:600">Fitri</div><div class="role">NIS:10210</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a11.jpg"><div style="font-weight:600">Gita</div><div class="role">NIS:10211</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a12.jpg"><div style="font-weight:600">Hadi</div><div class="role">NIS:10212</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a13.jpg"><div style="font-weight:600">Indah</div><div class="role">NIS:10213</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a14.jpg"><div style="font-weight:600">Joko</div><div class="role">NIS:10214</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a15.jpg"><div style="font-weight:600">Kartika</div><div class="role">NIS:10215</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a16.jpg"><div style="font-weight:600">Luki</div><div class="role">NIS:10216</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a17.jpg"><div style="font-weight:600">Maya</div><div class="role">NIS:10217</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a18.jpg"><div style="font-weight:600">Nanda</div><div class="role">NIS:10218</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a19.jpg"><div style="font-weight:600">Oscar</div><div class="role">NIS:10219</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a20.jpg"><div style="font-weight:600">Putri</div><div class="role">NIS:10220</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a21.jpg"><div style="font-weight:600">Qori</div><div class="role">NIS:10221</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a22.jpg"><div style="font-weight:600">Rudi</div><div class="role">NIS:10222</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a23.jpg"><div style="font-weight:600">Sari</div><div class="role">NIS:10223</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a24.jpg"><div style="font-weight:600">Tono</div><div class="role">NIS:10224</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a25.jpg"><div style="font-weight:600">Umi</div><div class="role">NIS:10225</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a26.jpg"><div style="font-weight:600">Vino</div><div class="role">NIS:10226</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a27.jpg"><div style="font-weight:600">Wati</div><div class="role">NIS:10227</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a28.jpg"><div style="font-weight:600">Xander</div><div class="role">NIS:10228</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a29.jpg"><div style="font-weight:600">Yuni</div><div class="role">NIS:10229</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a30.jpg"><div style="font-weight:600">Zaki</div><div class="role">NIS:10230</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a31.jpg"><div style="font-weight:600">Andi</div><div class="role">NIS:10231</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a32.jpg"><div style="font-weight:600">Budi</div><div class="role">NIS:10232</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a33.jpg"><div style="font-weight:600">Cici</div><div class="role">NIS:10233</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a34.jpg"><div style="font-weight:600">Dani</div><div class="role">NIS:10234</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a35.jpg"><div style="font-weight:600">Elsa</div><div class="role">NIS:10235</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a36.jpg"><div style="font-weight:600">Fajar</div><div class="role">NIS:10236</div></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="section-title" id="gallery-toggle">📸 Foto Bersama</div>
+        <div class="gallery" id="gallery-list">
+          <img src="https://files.catbox.moe/foto1.jpg" alt="Foto kelas">
+          <img src="https://files.catbox.moe/foto2.jpg" alt="Kegiatan DKV">
+          <img src="https://files.catbox.moe/foto3.jpg" alt="Belajar di studio">
+          <img src="https://files.catbox.moe/foto4.jpg" alt="Acara sekolah">
+          <img src="https://files.catbox.moe/foto5.jpg" alt="Kebersamaan">
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2025 SMK KRISTEN 1 · Kelas X DKV · Dibuat dengan 💜 semangat kebersamaan
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('roster-toggle').addEventListener('click', function() {
+      const roster = document.getElementById('roster-list');
+      this.classList.toggle('expanded');
+      roster.classList.toggle('show');
+    });
+
