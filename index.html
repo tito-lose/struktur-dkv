@@ -210,49 +210,235 @@
   </header>
 
   <main>
-<div class="container">
-  <section class="card">
-    <div class="section-title">Struktur Kelas X DKV</div>
-    <div class="info-grid">
 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Struktur Kelas X DKV</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f9fafb;
+      margin: 0;
+      padding: 20px;
+      color: #000;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #4f46e5;
+      padding-bottom: 10px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 20px;
+      justify-items: center;
+    }
+
+    .info-item {
+      background: #f3f4f6;
+      border-radius: 12px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .info-item img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 10px;
+      border: 2px solid #4f46e5;
+    }
+
+    .duo {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+
+    .person {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 120px;
+      text-align: center;
+    }
+
+    .person img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 8px;
+      border: 2px solid #4f46e5;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .person div {
+      font-size: 13px;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="section-title">Struktur Kelas X DKV</div>
+
+    <div class="info-grid">
       <!-- Wali Kelas -->
       <div class="info-item">
-        <img src="https://files.catbox.moe/z3vfif.jpg" alt="Ibu Sri Mulyani" style="width:100px; height:100px; object-fit:cover; border-radius:50%; margin-bottom:10px;">
+        <img src="https://files.catbox.moe/z3vfif.jpg" alt="Ibu Sri Mulyani">
         <div>Wali Kelas</div>
         <div><strong>Ibu Sri Mulyani, S.Pd</strong></div>
-        <div>ULANG TAHUN :</div>
+        <div>Tanggal Lahir :</div>
       </div>
 
       <!-- Ketua Kelas -->
       <div class="info-item">
-        <img src="https://files.catbox.moe/nrtbor.jpg" alt="Yosafat Lumban Raja" style="width:100px; height:100px; object-fit:cover; border-radius:50%; margin-bottom:10px;">
+        <img src="https://files.catbox.moe/nrtbor.jpg" alt="Yosafat Lumban Raja">
         <div>Ketua Kelas</div>
         <div><strong>Yosafat Lumban Raja</strong></div>
-        <div>ULANG TAHUN :12 November 2009</div>
+        <div>Tanggal Lahir : 12 November 2009</div>
       </div>
 
       <!-- Wakil Ketua -->
       <div class="info-item">
-        <img src="https://files.catbox.moe/fjt0cg.jpg" alt="Vladimir Graviello" style="width:100px; height:100px; object-fit:cover; border-radius:50%; margin-bottom:10px;">
+        <img src="https://files.catbox.moe/fjt0cg.jpg" alt="Vladimir Graviello">
         <div>Wakil Ketua</div>
         <div><strong>Vladimir Graviello</strong></div>
-        <div>ULANG TAHUN :27 Juli 2009</div>
+        <div>Tanggal Lahir : 27 Juli 2009</div>
       </div>
 
       <!-- Bendahara -->
       <div class="info-item">
-        <img src="https://files.catbox.moe/contoh.jpg" alt="Cantika" style="width:100px; height:100px; object-fit:cover; border-radius:50%; margin-bottom:10px;">
+        <img src="https://files.catbox.moe/t89imm.jpg" alt="Cantika">
         <div>Bendahara</div>
         <div><strong>Cantika Widia Lestari</strong></div>
-        <div>ULANG TAHUN :30 Agustus 2009</div>
+        <div>Tanggal Lahir : 30 Agustus 2009</div>
       </div>
-            <!-- Sekretaris -->
+
+      <!-- Sekretaris -->
       <div class="info-item">
-        <img src="https://files.catbox.moe/bc27au.jpg" alt="Febe " style="width:100px; height:100px; object-fit:cover; border-radius:50%; margin-bottom:10px;">
+        <img src="https://files.catbox.moe/bc27au.jpg" alt="Febe">
         <div>Sekretaris</div>
         <div><strong>Febe Zereh Lasmaria Sinaga</strong></div>
-        <div>ULANG TAHUN :21 Februari 2009</div>
+        <div>Tanggal Lahir : 21 Februari 2009</div>
       </div>
+    </div>
+
+    <br><br>
+    <div class="section-title">Seksi-Seksi</div>
+
+    <!-- Seksi Kebersihan -->
+    <div class="info-item">
+      <div style="font-weight:700; margin-bottom:10px;">Seksi Kebersihan</div>
+      <div class="duo">
+        <div class="person">
+          <img src="https://files.catbox.moe/clean1.jpg" alt="Nama 1">
+          <div><strong>[Nama 1]</strong></div>
+          <div>Tanggal Lahir : [Tanggal]</div>
+        </div>
+        <div class="person">
+          <img src="https://files.catbox.moe/clean2.jpg" alt="Nama 2">
+          <div><strong>[Nama 2]</strong></div>
+          <div>Tanggal Lahir : [Tanggal]</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seksi Kerapihan -->
+    <div class="info-item">
+      <div style="font-weight:700; margin-bottom:10px;">Seksi Kerapihan</div>
+      <div class="duo">
+        <div class="person">
+          <img src="https://files.catbox.moe/neat1.jpg" alt="Nama 1">
+          <div><strong>[Nama 1]</strong></div>
+          <div>Tanggal Lahir : [Tanggal]</div>
+        </div>
+        <div class="person">
+          <img src="https://files.catbox.moe/neat2.jpg" alt="Nama 2">
+          <div><strong>[Nama 2]</strong></div>
+          <div>Tanggal Lahir : [Tanggal]</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seksi Keamanan -->
+    <div class="info-item">
+      <div style="font-weight:700; margin-bottom:10px;">Seksi Keamanan</div>
+      <div class="duo">
+        <div class="person">
+          <img src="https://files.catbox.moe/secure1.jpg" alt="Nama 1">
+          <div><strong>[Nama 1]</strong></div>
+          <div>Tanggal Lahir : [Tanggal]</div>
+        </div>
+        <div class="person">
+          <img src="https://files.catbox.moe/secure2.jpg" alt="Nama 2">
+          <div><strong>[Nama 2]</strong></div>
+          <div>Tanggal Lahir : [Tanggal]</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seksi Kedisiplinan -->
+    <div class="info-item">
+      <div style="font-weight:700; margin-bottom:10px;">Seksi Kedisiplinan</div>
+      <div class="duo">
+        <div class="person">
+          <img src="https://files.catbox.moe/disc1.jpg" alt="Nama 1">
+          <div><strong>[Nama 1]</strong></div>
+          <div>Tanggal Lahir : [Tanggal]</div>
+        </div>
+        <div class="person">
+          <img src="https://files.catbox.moe/disc2.jpg" alt="Nama 2">
+          <div><strong>[Nama 2]</strong></div>
+          <div>Tanggal Lahir : [Tanggal]</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seksi Kerohanian -->
+    <div class="info-item">
+      <div style="font-weight:700; margin-bottom:10px;">Seksi Kerohanian</div>
+      <div class="duo">
+        <div class="person">
+          <img src="https://files.catbox.moe/spirit1.jpg" alt="Nama 1">
+          <div><strong>[Nama 1]</strong></div>
+          <div>Tanggal Lahir : [Tanggal]</div>
+        </div>
+        <div class="person">
+          <img src="https://files.catbox.moe/spirit2.jpg" alt="Nama 2">
+          <div><strong>[Nama 2]</strong></div>
+          <div>Tanggal Lahir : [Tanggal]</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
+
+
 
     </div>
   </section>
@@ -260,41 +446,41 @@
 
         <div class="section-title" id="roster-toggle">👥 Daftar Anggota</div>
         <div class="roster" id="roster-list">
-          <div class="student"><img src="https://files.catbox.moe/dlfgkp.jpg"><div style="font-weight:600">Amela Juwita Christine</div><div class="role">ULANG TAHUN : 22 Januari 2010</div></div>
-          <div class="student"><img src="https://files.catbox.moe/a2.jpg"><div style="font-weight:600">Anne Callysta Cordella Putri</div><div class="role">ULANG TAHUN : 22 Oktober 2010</div></div>
-          <div class="student"><img src="https://files.catbox.moe/7d9urd.jpg"><div style="font-weight:600">Ariel Kusuma Atmaja</div><div class="role">ULANG TAHUN : 1 Februari 2008</div></div>
-          <div class="student"><img src="https://files.catbox.moe/a4.jpg"><div style="font-weight:600">Arjuna Putra Wahyu Wibawa</div><div class="role">ULANG TAHUN : 18 Oktober 2009</div></div>
-          <div class="student"><img src="https://files.catbox.moe/fygkwi.jpg"><div style="font-weight:600">Chetsiah Arum S</div><div class="role">ULANG TAHUN : 17 Oktober 2009</div></div>
-          <div class="student"><img src="https://files.catbox.moe/j427he.jpg"><div style="font-weight:600">Devano Galvin Sunario</div><div class="role">ULANG TAHUN : 16 Maret 2010</div></div>
-          <div class="student"><img src="https://files.catbox.moe/9zdn7r.jpg"><div style="font-weight:600">Emmanuel Victor Godeliva</div><div class="role">ULANG TAHUN : 13 Agustus 2009 </div></div>
-          <div class="student"><img src="https://files.catbox.moe/a2.jpg"><div style="font-weight:600">Evander Hatta Permana</div><div class="role">ULANG TAHUN : </div></div>
-          <div class="student"><img src="https://files.catbox.moe/hfj1ad.jpg"><div style="font-weight:600">Felicia Theadoroty O</div><div class="role">ULANG TAHUN : 11 Oktober 2008</div></div>
-          <div class="student"><img src="https://files.catbox.moe/a1.jpg"><div style="font-weight:600">Fransisca Jesslyn Arleta </div><div class="role">ULANG TAHUN : 13 Maret 2010</div></div>
-          <div class="student"><img src="https://files.catbox.moe/slwjto.jpg"><div style="font-weight:600">Ignatius Sakti Priyo Anggoro</div><div class="role">ULANG TAHUN : 14 Mei 2009</div></div>
-          <div class="student"><img src="https://files.catbox.moe/17fizg.jpg"><div style="font-weight:600">Immanuel Isa Adi Saputra</div><div class="role">ULANG TAHUN : 6 Juli 2009</div></div>
-          <div class="student"><img src="https://files.catbox.moe/736zpi.jpg"><div style="font-weight:600">Jonathan Christobal Andriyanto </div><div class="role">ULANG TAHUN : 20 Februari 2010</div></div>
-          <div class="student"><img src="https://files.catbox.moe/ws534a.jpg"><div style="font-weight:600">Joyce Daniella Khrisma Almas</div><div class="role">ULANG TAHUN : 09 April 2010</div></div>
-          <div class="student"><img src="https://files.catbox.moe/a2.jpg"><div style="font-weight:600">Kevien Mayhesa </div><div class="role">ULANG TAHUN : 9 Mei 2009</div></div>
-          <div class="student"><img src="https://files.catbox.moe/a3.jpg"><div style="font-weight:600">Kevin Fernando J</div><div class="role">ULANG TAHUN : 20 September 2009</div></div>
-          <div class="student"><img src="https://files.catbox.moe/a4.jpg"><div style="font-weight:600">Kharistheo Natannael</div><div class="role">ULANG TAHUN : 29 Desember 2009</div></div>
-          <div class="student"><img src="https://files.catbox.moe/j0xbnb.jpg"><div style="font-weight:600">Krishna Winengku Berkah</div><div class="role">ULANG TAHUN : 19 Agustus 2010</div></div>
-          <div class="student"><img src="https://files.catbox.moe/pcekbr.jpg"><div style="font-weight:600">Leonardo Pandu W.P</div><div class="role">ULANG TAHUN : 19 Agustus 2009</div></div>
-          <div class="student"><img src="https://files.catbox.moe/a1.jpg"><div style="font-weight:600">Marvel Simanjuntak</div><div class="role">ULANG TAHUN : 5 Februari 2010</div></div>
-          <div class="student"><img src="https://files.catbox.moe/a1.jpg"><div style="font-weight:600">Muhammad Riski R</div><div class="role">ULANG TAHUN : </div></div>
-          <div class="student"><img src="https://files.catbox.moe/8cxu60.jpg"><div style="font-weight:600">Nandito</div><div class="role">ULANG TAHUN : 3 September 2009</div></div>
-          <div class="student"><img src="https://files.catbox.moe/a3.jpg"><div style="font-weight:600">Naomi Nathanaila Siwi</div><div class="role">ULANG TAHUN : 25 Desember 2009</div></div>
-          <div class="student"><img src="https://files.catbox.moe/tyew7t.jpg"><div style="font-weight:600">Natannael Wibowo</div><div class="role">ULANG TAHUN : </div></div>
-          <div class="student"><img src="https://files.catbox.moe/xnqu7u.jpg"><div style="font-weight:600">Otniel Lantip We Bagas Prakoso</div><div class="role">ULANG TAHUN : 4 Mei 2009</div></div>
-          <div class="student"><img src="https://files.catbox.moe/a1.jpg"><div style="font-weight:600">Refaya Noel Satria</div><div class="role">ULANG TAHUN : 13 Desember 2009</div></div>
-          <div class="student"><img src="https://files.catbox.moe/a1.jpg"><div style="font-weight:600">Rivan Arfianto Tampu Bolon</div><div class="role">ULANG TAHUN : 4 Juli 2010</div></div>
-          <div class="student"><img src="https://files.catbox.moe/8zklq1.jpg"><div style="font-weight:600">Rizky Maulana Malik Hidayatullah </div><div class="role">ULANG TAHUN : 7 Januari 2008</div></div>
-          <div class="student"><img src="https://files.catbox.moe/a1.jpg"><div style="font-weight:600">Satria Ghozhaly</div><div class="role">ULANG TAHUN : 15 Desember 2009</div></div>
-          <div class="student"><img src="https://files.catbox.moe/ewpmb6.jpg"><div style="font-weight:600">Valendio Immanuel Eltito</div><div class="role">ULANG TAHUN : 6 November 2008</div></div>
-          <div class="student"><img src="https://files.catbox.moe/qvy4ge.jpg"><div style="font-weight:600">Valent Cristian</div><div class="role">ULANG TAHUN : 12 Februari 2010</div></div>
-          <div class="student"><img src="https://files.catbox.moe/a1.jpg"><div style="font-weight:600">Yobel Yordan Krisvantito</div><div class="role">ULANG TAHUN : 25 November 2008</div></div>
-          <div class="student"><img src="https://files.catbox.moe/6oh6r7.jpg"><div style="font-weight:600">Yonatan Agung</div><div class="role">ULANG TAHUN : 19 Juli 2010</div></div>
-          <div class="student"><img src="https://files.catbox.moe/ypgxf7.jpg"><div style="font-weight:600">Yosafat Andi</div><div class="role">ULANG TAHUN : 31 Januari 2008</div></div>
-          <div class="student"><img src="https://files.catbox.moe/h50s3m.jpg"><div style="font-weight:600">Zaeylanna Kiransya H</div><div class="role">ULANG TAHUN : 25 Agustus 2009</div></div>
+          <div class="student"><img src="https://files.catbox.moe/dlfgkp.jpg"><div style="font-weight:600">Amela Juwita Christine</div><div class="role">Tanggal Lahir : 22 Januari 2010</div></div>
+          <div class="student"><img src="https://files.catbox.moe/za1rj2.jpg"><div style="font-weight:600">Anne Callysta Cordella Putri</div><div class="role">Tanggal Lahir : 22 Oktober 2010</div></div>
+          <div class="student"><img src="https://files.catbox.moe/7d9urd.jpg"><div style="font-weight:600">Ariel Kusuma Atmaja</div><div class="role">Tanggal Lahir : 1 Februari 2008</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a4.jpg"><div style="font-weight:600">Arjuna Putra Wahyu Wibawa</div><div class="role">Tanggal Lahir : 18 Oktober 2009</div></div>
+          <div class="student"><img src="https://files.catbox.moe/fygkwi.jpg"><div style="font-weight:600">Chetsiah Arum S</div><div class="role">Tanggal Lahir : 17 Oktober 2009</div></div>
+          <div class="student"><img src="https://files.catbox.moe/j427he.jpg"><div style="font-weight:600">Devano Galvin Sunario</div><div class="role">Tanggal Lahir : 16 Maret 2010</div></div>
+          <div class="student"><img src="https://files.catbox.moe/9zdn7r.jpg"><div style="font-weight:600">Emmanuel Victor Godeliva</div><div class="role">Tanggal Lahir : 13 Agustus 2009 </div></div>
+          <div class="student"><img src="https://files.catbox.moe/a2.jpg"><div style="font-weight:600">Evander Hatta Permana</div><div class="role">Tanggal Lahir : 24 November 2009</div></div>
+          <div class="student"><img src="https://files.catbox.moe/hfj1ad.jpg"><div style="font-weight:600">Felicia Theadoroty O</div><div class="role">Tanggal Lahir : 11 Oktober 2008</div></div>
+          <div class="student"><img src="https://files.catbox.moe/lky4sf.jpg"><div style="font-weight:600">Fransisca Jesslyn Arleta </div><div class="role">Tanggal Lahir : 13 Maret 2010</div></div>
+          <div class="student"><img src="https://files.catbox.moe/slwjto.jpg"><div style="font-weight:600">Ignatius Sakti Priyo Anggoro</div><div class="role">Tanggal Lahir : 14 Mei 2009</div></div>
+          <div class="student"><img src="https://files.catbox.moe/17fizg.jpg"><div style="font-weight:600">Immanuel Isa Adi Saputra</div><div class="role">Tanggal Lahir : 6 Juli 2009</div></div>
+          <div class="student"><img src="https://files.catbox.moe/736zpi.jpg"><div style="font-weight:600">Jonathan Christobal Andriyanto </div><div class="role">Tanggal Lahir : 20 Februari 2010</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a1.jpg"><div style="font-weight:600">Joyce Daniella Khrisma Almas</div><div class="role">Tanggal Lahir : 09 April 2010</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a2.jpg"><div style="font-weight:600">Kevien Mayhesa </div><div class="role">Tanggal Lahir : 9 Mei 2009</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a3.jpg"><div style="font-weight:600">Kevin Fernando J</div><div class="role">Tanggal Lahir : 20 September 2009</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a4.jpg"><div style="font-weight:600">Kharistheo Natannael</div><div class="role">Tanggal Lahir : 29 Desember 2009</div></div>
+          <div class="student"><img src="https://files.catbox.moe/j0xbnb.jpg"><div style="font-weight:600">Krishna Winengku Berkah</div><div class="role">Tanggal Lahir : 19 Agustus 2010</div></div>
+          <div class="student"><img src="https://files.catbox.moe/pcekbr.jpg"><div style="font-weight:600">Leonardo Pandu W.P</div><div class="role">Tanggal Lahir : 19 Agustus 2009</div></div>
+          <div class="student"><img src="https://files.catbox.moe/27qnyv.jpg"><div style="font-weight:600">Marvel Simanjuntak</div><div class="role">Tanggal Lahir : 5 Februari 2010</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a1.jpg"><div style="font-weight:600">Muhammad Riski R</div><div class="role">Tanggal Lahir : </div></div>
+          <div class="student"><img src="https://files.catbox.moe/8cxu60.jpg"><div style="font-weight:600">Nandito</div><div class="role">Tanggal Lahir : 3 September 2009</div></div>
+          <div class="student"><img src="https://files.catbox.moe/gmkxwg.jpg"><div style="font-weight:600">Naomi Nathanaila Siwi</div><div class="role">Tanggal Lahir : 25 Desember 2009</div></div>
+          <div class="student"><img src="https://files.catbox.moe/tyew7t.jpg"><div style="font-weight:600">Natannael Wibowo</div><div class="role">Tanggal Lahir : 4 Desember 2009</div></div>
+          <div class="student"><img src="https://files.catbox.moe/xnqu7u.jpg"><div style="font-weight:600">Otniel Lantip We Bagas Prakoso</div><div class="role">Tanggal Lahir : 4 Mei 2009</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a1.jpg"><div style="font-weight:600">Refaya Noel Satria</div><div class="role">Tanggal Lahir : 13 Desember 2009</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a1.jpg"><div style="font-weight:600">Rivan Arfianto Tampu Bolon</div><div class="role">Tanggal Lahir : 4 Juli 2010</div></div>
+          <div class="student"><img src="https://files.catbox.moe/8zklq1.jpg"><div style="font-weight:600">Rizky Maulana Malik Hidayatullah </div><div class="role">Tanggal Lahir : 7 Januari 2008</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a1.jpg"><div style="font-weight:600">Satria Ghozhaly</div><div class="role">Tanggal Lahir : 15 Desember 2009</div></div>
+          <div class="student"><img src="https://files.catbox.moe/ewpmb6.jpg"><div style="font-weight:600">Valendio Immanuel Eltito</div><div class="role">Tanggal Lahir : 6 November 2008</div></div>
+          <div class="student"><img src="https://files.catbox.moe/qvy4ge.jpg"><div style="font-weight:600">Valent Cristian</div><div class="role">Tanggal Lahir : 12 Februari 2010</div></div>
+          <div class="student"><img src="https://files.catbox.moe/a1.jpg"><div style="font-weight:600">Yobel Yordan Krisvantito</div><div class="role">Tanggal Lahir : 25 November 2008</div></div>
+          <div class="student"><img src="https://files.catbox.moe/6oh6r7.jpg"><div style="font-weight:600">Yonatan Agung</div><div class="role">Tanggal Lahir : 19 Juli 2010</div></div>
+          <div class="student"><img src="https://files.catbox.moe/ypgxf7.jpg"><div style="font-weight:600">Yosafat Andi</div><div class="role">Tanggal Lahir : 31 Januari 2008</div></div>
+          <div class="student"><img src="https://files.catbox.moe/h50s3m.jpg"><div style="font-weight:600">Zaeylanna Kiransya H</div><div class="role">Tanggal Lahir : 25 Agustus 2009</div></div>
 
         </div>
       </section>
@@ -316,8 +502,13 @@
       <img src="https://files.catbox.moe/b4u5ks.jpg" alt="Acara sekolah">
     </div>
     <div class="mySlides fade">
-      <img src="https://files.catbox.moe/b4u5ks.jpg" alt="Kebersamaan">
+      <img src="https://files.catbox.moe/c26ats.jpg" alt="Kebersamaan">
     </div>
+    <div class="mySlides fade">
+      <img src="https://files.catbox.moe/xh7mt2.jpg" alt="Kebersamaan">
+    </div>
+    <div class="mySlides fade">
+      <img src="https://files.catbox.moe/utaebf.jpg" alt="Kebersamaan">
   </div>
 </section>
 
@@ -369,7 +560,205 @@ function showSlides() {
 </script>
 
   <main>
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jadwal Pelajaran X DKV — Geser Manual</title>
+  <style>
+    :root {
+      font-family: "Poppins", sans-serif;
+      --bg: #ffffff;
+      --text: #000000;
+    }
+    body {
+      margin: 0;
+      padding: 20px;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+    h1 {
+      text-align: center;
+      font-size: 22px;
+      margin-bottom: 16px;
+    }
+    .slider {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      gap: 16px;
+      width: 90%;
+      max-width: 700px;
+      padding-bottom: 10px;
+    }
+    .slide {
+      flex: 0 0 100%;
+      scroll-snap-align: center;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      background: #f9fafb;
+      position: relative;
+    }
+    .slide img {
+      width: 100%;
+      height: 380px;
+      object-fit: cover;
+      display: block;
+    }
+    .caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(255,255,255,0.85);
+      text-align: center;
+      padding: 8px;
+      font-weight: 600;
+    }
+    ::-webkit-scrollbar {
+      height: 6px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #d1d5db;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>📚 Jadwal Pelajaran Ganji Kelas X DKV</h1>
 
+  <div class="slider">
+    <div class="slide">
+      <img src="https://files.catbox.moe/abc123.jpg" alt="Jadwal Senin">
+      <div class="caption">Senin</div>
+    </div>
+    <div class="slide">
+      <img src="https://files.catbox.moe/def456.jpg" alt="Jadwal Selasa">
+      <div class="caption">Selasa</div>
+    </div>
+    <div class="slide">
+      <img src="https://files.catbox.moe/ghi789.jpg" alt="Jadwal Rabu">
+      <div class="caption">Rabu</div>
+    </div>
+    <div class="slide">
+      <img src="https://files.catbox.moe/jkl012.jpg" alt="Jadwal Kamis">
+      <div class="caption">Kamis</div>
+    </div>
+    <div class="slide">
+      <img src="https://files.catbox.moe/mno345.jpg" alt="Jadwal Jumat">
+      <div class="caption">Jumat</div>
+    </div>
+  </div>
+</body>
+</html>
+
+  <!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jadwal Pelajaran X DKV — Geser Manual</title>
+  <style>
+    :root {
+      font-family: "Poppins", sans-serif;
+      --bg: #ffffff;
+      --text: #000000;
+    }
+    body {
+      margin: 0;
+      padding: 20px;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+    h1 {
+      text-align: center;
+      font-size: 22px;
+      margin-bottom: 16px;
+    }
+    .slider {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      gap: 16px;
+      width: 90%;
+      max-width: 700px;
+      padding-bottom: 10px;
+    }
+    .slide {
+      flex: 0 0 100%;
+      scroll-snap-align: center;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      background: #f9fafb;
+      position: relative;
+    }
+    .slide img {
+      width: 100%;
+      height: 380px;
+      object-fit: cover;
+      display: block;
+    }
+    .caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(255,255,255,0.85);
+      text-align: center;
+      padding: 8px;
+      font-weight: 600;
+    }
+    ::-webkit-scrollbar {
+      height: 6px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #d1d5db;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>📚 Jadwal Pelajaran Genap Kelas X DKV</h1>
+
+  <div class="slider">
+    <div class="slide">
+      <img src="https://files.catbox.moe/abc123.jpg" alt="Jadwal Senin">
+      <div class="caption">Senin</div>
+    </div>
+    <div class="slide">
+      <img src="https://files.catbox.moe/def456.jpg" alt="Jadwal Selasa">
+      <div class="caption">Selasa</div>
+    </div>
+    <div class="slide">
+      <img src="https://files.catbox.moe/ghi789.jpg" alt="Jadwal Rabu">
+      <div class="caption">Rabu</div>
+    </div>
+    <div class="slide">
+      <img src="https://files.catbox.moe/jkl012.jpg" alt="Jadwal Kamis">
+      <div class="caption">Kamis</div>
+    </div>
+    <div class="slide">
+      <img src="https://files.catbox.moe/mno345.jpg" alt="Jadwal Jumat">
+      <div class="caption">Jumat</div>
+    </div>
+  </div>
+</body>
+</html>
+
+    
   <footer>
     <div class="container">
       © 2025 SMK KRISTEN 1 · Kelas X DKV · Dibuat Oleh Yobel Yordan K dan Teman Teman
